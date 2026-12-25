@@ -1,0 +1,22 @@
+STUDY COUNTDOWN - END USER LICENSE AGREEMENT
+
+Copyright (c) 2026 @arshya13877831a (Telegram). All rights reserved.
+
+Study Countdown (the "Software") is protected by copyright. It is licensed, not sold.
+
+1. You may install and use the Software for your own personal study, free of charge, on devices you own or control.
+
+2. Without prior written permission from the copyright holder you may NOT:
+   a) sell, rent, lease, sublicense or otherwise commercialize the Software;
+   b) copy, upload or redistribute the Software or its installer, in whole or in part, except by sharing the official download link published by the copyright holder;
+   c) modify, translate or create derivative works of the Software;
+   d) reverse engineer, decompile or disassemble the Software, except where applicable law expressly allows it;
+   e) remove or change this notice, the copyright notices or the author credit.
+
+3. The Software includes third-party open source components (including Electron and Chromium) that remain under their own licenses. Their license texts are distributed with the Software (LICENSE.electron.txt and LICENSES.chromium.html). Nothing in this agreement limits your rights under those licenses.
+
+4. The Software is provided "as is", without warranty of any kind. The Software's site lock and emergency exit features are study aids and are not a security product. To the maximum extent permitted by law, the copyright holder is not liable for any damages arising from the use of the Software.
+
+5. This license ends automatically if you break these terms. Then you must stop using and delete all copies of the Software.
+
+Contact: @arshya13877831a (Telegram) - Channel: t.me/studycount
